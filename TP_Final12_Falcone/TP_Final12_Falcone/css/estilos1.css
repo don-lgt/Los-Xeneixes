@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;   
+    background-image: url(../img/fondo1.jpg); 
+    background-size: cover;       /* Cubre toda la pantalla */
+    background-repeat: no-repeat; /* No se repite */
+    background-attachment: fixed; /* El fondo no se mueve al bajar */
+    background-position: center;  /* Centra la imagen */
+}
+header {
+    background: #0c056b;
+    color: #ffa600;
+    padding: 1.5rem;
+    text-align: center;
+}
+nav {
+    background: #ffa600;
+    padding: 10px;
+    text-align: center;
+    position: sticky; /* Para que el menú te siga al bajar */
+    top: 0;
+}
+nav a {
+    color: #ffffff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+/* El contenedor principal ahora tiene un fondo amarillo con transparencia */
+main {
+    padding: 30px;
+    max-width: 900px;
+    margin: 40px auto; /* Separación arriba y abajo */
+    background: rgba(255, 238, 0, 0.5); /* Fondo amarillo opaco para que se lea el texto */
+    border-radius: 10px; /* Bordes redondeados */
+}
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #0c056b;
+    border-top: 5px solid #ffa600;
+    color: #ffa600;
+    margin-top: 50px;
+}

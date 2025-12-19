@@ -1,0 +1,87 @@
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-image: url('../img/fondo2.jpg'); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    color: #000000; /* Para el texto general */
+}
+header {
+    background: #0c056b;
+    color:#ffa600; 
+    padding: 1.0rem;
+    text-align: center;
+}
+header p {
+    font-size: 1.0em;
+    text-align: center;
+}
+nav {
+    background: #ffa600;
+    padding: 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* Asegura que el menú esté siempre encima */
+}
+nav a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+nav a:hover {
+    color: #ffffff;
+}
+.content-wrapper {
+    display: flex; 
+    justify-content: center;
+    align-items: flex-start; /* Alinea los elementos al inicio (arriba) */
+    max-width: 1300px; 
+    margin: 80px auto; /* Espaciado y centrado */
+    padding: 40px;
+    gap: 30px; /* Espacio entre los elementos */
+}
+main {
+    flex-grow: 1; 
+    max-width: 700px; /* Ancho máximo para el texto de la historia */
+    background: rgba(252, 255, 83, 0.747); 
+    border-radius: 10px;
+    padding: 30px;
+    min-height: 500px; /* Para que siempre tenga una altura base */
+}
+.sidebar {
+    width: 200px; /* Ancho fijo para cada columna lateral */
+    display: flex;
+    flex-direction: column; /* Apila las imágenes verticalmente */
+    gap: 60px;
+    padding-top: 20px; /* Pequeño ajuste para que no se peguen arriba */
+}
+.sidebar img {
+    width: 100%; /* Las imágenes ocupan todo el ancho de la columna */
+    height: auto;
+    border-radius: 8px;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0c056b;
+    color: #ffa600;
+    margin-top: 50px;
+    border-top: 5px solid #ffa600;
+}
+h2, h3 {
+    color: #0c056b; 
+    border-bottom: 2px solid #ffa600;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+p {
+    margin-bottom: 15px;
+    text-align: center;
+}
